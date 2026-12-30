@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Bagdget · File YouTube",
+  "description": "Envoie à Bagdget les prochains titres affichés par YouTube sur ce PC.",
+  "version": "1.0.0",
+  "permissions": ["storage"],
+  "host_permissions": ["http://127.0.0.1/*"],
+  "action": { "default_popup": "popup.html" },
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*", "https://music.youtube.com/*"],
+      "js": ["queue.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

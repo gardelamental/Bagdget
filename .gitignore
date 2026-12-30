@@ -1,0 +1,12 @@
+bin/
+obj/
+Application/
+artifacts/
+.vs/
+*.user
+*.suo
+*.exe
+ThemeAssets/mercure.png
+ThemeAssets/spectre.gif
+.env
+.env.*

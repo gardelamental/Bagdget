@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <AssemblyName>Bagdget</AssemblyName>
+    <Product>Bagdget</Product>
+    <Version>1.20.0-preview.1</Version>
+    <ApplicationManifest>Bagdget.manifest</ApplicationManifest>
+    <ApplicationIcon>Bagdget.ico</ApplicationIcon>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="Bagdget.ico" />
+    <EmbeddedResource Include="Spotify-White.png" LogicalName="Bagdget.SpotifyLogo.png" />
+    <EmbeddedResource Include="YouTubeExtension/*" LogicalName="Bagdget.YouTubeExtension.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="ThemeAssets/*" LogicalName="Bagdget.ThemeArt.%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>
